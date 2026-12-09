@@ -5,7 +5,7 @@ def img(base,name,w,h,alt,extra=""):
     return f'<img src="{base}{name}.svg" alt="{alt}" width="{round(w*S)}" height="{round(h*S)}" style="border:0;{extra}">'
 def build(base):
     P="https://weav3r.dev/pricelist/4503092"; T="https://www.torn.com/trade.php#step=start&amp;userID=4503092"
-    return f'''<div style="width:{px(441+40)}; margin:0 auto; padding:{px(20)}; box-sizing:border-box; background:#e8c995 url('{base}paper.jpg') no-repeat center / cover; text-align:center; line-height:0;">
+    return f'''<div style="width:{px(441+40)}; margin:0 auto; padding:{px(20)}; box-sizing:border-box; background:#f2e6cf url('{base}paper.jpg') no-repeat center / cover; text-align:center; line-height:0;">
 <div style="background:url('{base}frame-header.svg') no-repeat 0 0 / 100% 100%; height:{px(97)}; padding-top:{px(26)}; box-sizing:border-box;">
 {img(base,"title",203,26,"Meer's Market")}<br>
 <div style="height:{px(9)};"></div>
